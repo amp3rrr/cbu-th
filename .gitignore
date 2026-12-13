@@ -1,0 +1,25 @@
+# build output
+.pio/
+.vscode/
+compile_commands.json
+*.uf2
+*.rbl
+*.crc
+*.bin
+
+# logs
+*.log
+
+# vendor datasheets + extraction products (copyrighted; keep locally only)
+*.pdf
+bk7231u.txt
+bk7238.txt
+cht8310*.txt
+cht8310_pages/
+tmp_lib/
+
+# personal OTA scripts with my WiFi name baked in
+ota_pull.ps1
+
+# local-only helpers (e.g. datasheet extraction pipeline)
+local/
